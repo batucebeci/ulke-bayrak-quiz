@@ -1,0 +1,35 @@
+﻿# GitHub portfolio cleanup
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+local.properties
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Common generated files
+dist/
+build/
+out/
+coverage/
+
+# Node / React / Expo
+node_modules/
+.expo/
+.expo-shared/
+web-build/
+.parcel-cache/
